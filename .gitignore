@@ -1,0 +1,4 @@
+.DS_Store
+config.h
+.vscode/c_cpp_properties.json
+SYSTEM_SPEC.md
